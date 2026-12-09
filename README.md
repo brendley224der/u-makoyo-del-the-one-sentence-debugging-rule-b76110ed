@@ -30,6 +30,10 @@ debugging rule to `/output/entry.txt`.
 - **v2 (157 chars, final):** "stop trusting ... instead" tightened to
   "distrust", dropping 13 characters with no loss of meaning, so the
   rule reads faster mid-debug.
+- **v3 (code only, same 157-char rule):** `main.py` now enforces the
+  brief's shape before writing (exactly one sentence, 1–200 chars) and
+  reads `/output/entry.txt` back after writing to prove the bytes on
+  disk are the rule — the program follows its own rule.
 
 ## Run
 
